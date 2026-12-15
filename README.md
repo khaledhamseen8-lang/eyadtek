@@ -4,9 +4,8 @@
 
 ## التحميل
 
-| الأندرويد | الويندوز |
-| --- | --- |
-| [تحميل نسخة الأندرويد (APK)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-1.7.82.apk) | [تحميل نسخة الويندوز (EXE)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-Windows-1.7.82.exe) |
+[![تحميل الأندرويد](https://img.shields.io/badge/%D8%AA%D8%AD%D9%85%D9%8A%D9%84_%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-1.7.82.apk)
+[![تحميل الويندوز](https://img.shields.io/badge/%D8%AA%D8%AD%D9%85%D9%8A%D9%84_%D8%A7%D9%84%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2-EXE-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-Windows-1.7.82.exe)
 
 آخر إصدار: **1.7.82**. تفاصيل كل تحديث في [صفحة الإصدارات](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest).
 

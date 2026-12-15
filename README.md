@@ -12,9 +12,9 @@
 
 ## عدد مرات التحميل
 
-[![APK downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.82/Clinic-1.7.82.apk?label=APK)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.82/Clinic-1.7.82.apk)
-[![Windows downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.82/Clinic-Windows-1.7.82.exe?label=Windows)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.82/Clinic-Windows-1.7.82.exe)
-[![Release notes downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.82/Release-notes-1.7.82.txt?label=notes)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.82/Release-notes-1.7.82.txt)
+[![APK downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.82/Clinic-1.7.82.apk?label=APK&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.82/Clinic-1.7.82.apk)
+[![Windows downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.82/Clinic-Windows-1.7.82.exe?label=Windows&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.82/Clinic-Windows-1.7.82.exe)
+[![Release notes downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.82/Release-notes-1.7.82.txt?label=notes&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.82/Release-notes-1.7.82.txt)
 
 ## إيه اللي جوه التطبيق
 

@@ -4,16 +4,16 @@
 
 ## التحميل
 
-[![Download APK](https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-1.7.82.apk)
-[![Download Windows](https://img.shields.io/badge/Download-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-Windows-1.7.82.exe)
+[![Download APK](https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-1.7.83.apk)
+[![Download Windows](https://img.shields.io/badge/Download-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-Windows-1.7.83.exe)
 
-آخر إصدار: **1.7.82**. تفاصيل كل تحديث في [صفحة الإصدارات](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest).
+آخر إصدار: **1.7.83**. تفاصيل كل تحديث في [صفحة الإصدارات](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest).
 
 ## عدد مرات التحميل
 
-[![APK downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.82/Clinic-1.7.82.apk?label=APK&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.82/Clinic-1.7.82.apk)
-[![Windows downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.82/Clinic-Windows-1.7.82.exe?label=Windows&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.82/Clinic-Windows-1.7.82.exe)
-[![Release notes downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.82/Release-notes-1.7.82.txt?label=notes&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.82/Release-notes-1.7.82.txt)
+[![APK downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.83/Clinic-1.7.83.apk?label=APK&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.83/Clinic-1.7.83.apk)
+[![Windows downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.83/Clinic-Windows-1.7.83.exe?label=Windows&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.83/Clinic-Windows-1.7.83.exe)
+[![Release notes downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.83/Release-notes-1.7.83.txt?label=notes&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.83/Release-notes-1.7.83.txt)
 
 ## إيه اللي جوه التطبيق
 

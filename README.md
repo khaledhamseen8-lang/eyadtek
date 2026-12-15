@@ -8,7 +8,13 @@
 | --- | --- |
 | [تحميل نسخة الأندرويد (APK)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-1.7.82.apk) | [تحميل نسخة الويندوز (EXE)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-Windows-1.7.82.exe) |
 
-آخر إصدار: **1.7.82**. تفاصيل كل تحديث في [صفحة الإصدارات](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest)، وجنب كل ملف عدّاد بعدد مرات التحميل.
+آخر إصدار: **1.7.82**. تفاصيل كل تحديث في [صفحة الإصدارات](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest).
+
+## عدد مرات التحميل
+
+[![APK downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.82/Clinic-1.7.82.apk?label=APK)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.82/Clinic-1.7.82.apk)
+[![Windows downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.82/Clinic-Windows-1.7.82.exe?label=Windows)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.82/Clinic-Windows-1.7.82.exe)
+[![Release notes downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.82/Release-notes-1.7.82.txt?label=notes)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.82/Release-notes-1.7.82.txt)
 
 ## إيه اللي جوه التطبيق
 

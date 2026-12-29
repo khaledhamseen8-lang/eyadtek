@@ -1,19 +1,18 @@
 # عيادتك (Eyadtek)
 
-تطبيق العيادة: ملف المريض والروشتة في مكان واحد. شغال من غير إنترنت، وعلى الأندرويد والويندوز.
+تطبيق العيادة: ملف المريض والروشتة في مكان واحد. شغال من غير إنترنت، وعلى الأندرويد والويندوز والآيفون.
 
 ## التحميل
 
-[![Download APK](https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-1.7.83.apk)
-[![Download Windows](https://img.shields.io/badge/Download-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-Windows-1.7.83.exe)
+[![Download APK](https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest/download/Clinic-2.0.90.apk)
+[![Download Windows](https://img.shields.io/badge/Download-Windows-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://eyadetak-updates.eyadetak.workers.dev/download/windows)
 
-آخر إصدار: **1.7.83**. تفاصيل كل تحديث في [صفحة الإصدارات](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest).
+آخر إصدار: **2.0.90**. تفاصيل كل تحديث في [صفحة الإصدارات](https://github.com/khaledhamseen8-lang/eyadtek/releases/latest).
 
 ## عدد مرات التحميل
 
-[![APK downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.83/Clinic-1.7.83.apk?label=APK&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.83/Clinic-1.7.83.apk)
-[![Windows downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.83/Clinic-Windows-1.7.83.exe?label=Windows&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.83/Clinic-Windows-1.7.83.exe)
-[![Release notes downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v1.7.83/Release-notes-1.7.83.txt?label=notes&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v1.7.83/Release-notes-1.7.83.txt)
+[![APK downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v2.0.90/Clinic-2.0.90.apk?label=APK&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v2.0.90/Clinic-2.0.90.apk)
+[![Release notes downloads](https://img.shields.io/github/downloads/khaledhamseen8-lang/eyadtek/v2.0.90/Release-notes-2.0.90.txt?label=notes&color=0969da)](https://github.com/khaledhamseen8-lang/eyadtek/releases/download/v2.0.90/Release-notes-2.0.90.txt)
 
 ## إيه اللي جوه التطبيق
 
@@ -21,13 +20,16 @@
 - اقتراح الأدوية بأسماء تجارية مصرية، وتعليمات للمريض بالعربي بتتكتب لوحدها.
 - تنبيهات للتفاعلات والاحتياطات، وتنبيهات لجرعات الكُلى.
 - روشتة جاهزة للطباعة.
-- قراءة تقرير الإيكو من صورة التقرير.
+- قراءة تقرير الإيكو والتحاليل من صورة.
+- مزامنة محلية بين الموبايل والكمبيوتر على نفس شبكة العيادة.
 - كل حاجة شغالة أوفلاين، وبيانات المرضى بتتخزن على الجهاز بس.
 
 ## التثبيت
 
 - **أندرويد:** نزّل ملف الـAPK وافتحه، ولو الجهاز سأل اسمح بالتثبيت من مصدر غير معروف.
 - **ويندوز:** نزّل ملف الـEXE وشغّله على طول، مفيش تسطيب.
+
+اسم الحزمة في 2.0.90 مختلف عن نسخة 1.7.x، فالإصدار الجديد بيتركب جنب القديم ومش بيشيله. سيب القديم متثبت لحد ما تتأكد إن بياناتك كلها موجودة.
 
 ## التحديثات
 
